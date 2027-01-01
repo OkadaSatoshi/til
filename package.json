@@ -1,17 +1,14 @@
 {
-  "husky": {
-    "hooks": {
-      "pre-commit": "lint-staged"
-    }
+  "private": true,
+  "scripts": {
+    "prepare": "husky"
   },
   "lint-staged": {
-    "*.md": "markdownlint -f '**/*.md' -i node_modules"
+    "*.md": "markdownlint --fix"
   },
-  "dependencies": {
-    "glob": "^7.1.6",
-    "husky": "^4.2.3",
-    "lint-staged": "^10.0.7",
-    "markdownlint": "^0.19.0",
-    "markdownlint-cli": "^0.22.0"
+  "devDependencies": {
+    "husky": "^9.1.7",
+    "lint-staged": "^17.7.1",
+    "markdownlint-cli": "^0.50.1"
   }
 }
